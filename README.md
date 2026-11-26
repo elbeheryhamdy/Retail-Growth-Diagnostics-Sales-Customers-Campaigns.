@@ -30,32 +30,34 @@ An end-to-end automated Business Intelligence and Analytics solution built on th
 
 The Power BI dashboard tracks **20 key business metrics** across sales, customers, and campaigns.
 
-🛒 Sales
-Total Revenue
-Total Units Sold
-Total Transactions
-Total Unique Products
-Total Retail Discount
-👥 Customers
-Total Customers
-AOV (Average Order Value)
-Avg Basket Size
-Purchase Frequency
-Month 5 Active Customers
-Month 23 Active Customers
-Month 5 Total Visits
-Month 23 Total Visits
-🎯 Campaigns & Promotions
-Total Campaigns Count
-Targeted Households
-Redeemed Households
-Household Redeem %
-Campaign Deliveries
-Campaign Responses
-Campaign Redeem %
-Coupons Redeemed
-Total Coupon Discount
-Avg Campaign Days
+### 🛒 Sales
+- **Total Revenue**
+- **Total Units Sold**
+- **Total Transactions**
+- **Total Unique Products**
+- **Total Retail Discount**
+
+### 👥 Customers
+- **Total Customers**
+- **AOV (Average Order Value)**
+- **Avg Basket Size**
+- **Purchase Frequency**
+- **Month 5 Active Customers**
+- **Month 23 Active Customers**
+- **Month 5 Total Visits**
+- **Month 23 Total Visits**
+
+### 🎯 Campaigns & Promotions
+- **Total Campaigns Count**
+- **Targeted Households**
+- **Redeemed Households**
+- **Household Redeem %**
+- **Campaign Deliveries**
+- **Campaign Responses**
+- **Campaign Redeem %**
+- **Coupons Redeemed**
+- **Total Coupon Discount**
+- **Avg Campaign Days**
 
 ## Instructor
 - **Amr Ayyad**
