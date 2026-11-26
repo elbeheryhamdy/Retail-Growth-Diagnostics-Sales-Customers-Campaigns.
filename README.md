@@ -36,7 +36,6 @@ Total Units Sold
 Total Transactions
 Total Unique Products
 Total Retail Discount
-
 👥 Customers
 Total Customers
 AOV (Average Order Value)
@@ -46,7 +45,6 @@ Month 5 Active Customers
 Month 23 Active Customers
 Month 5 Total Visits
 Month 23 Total Visits
-
 🎯 Campaigns & Promotions
 Total Campaigns Count
 Targeted Households
