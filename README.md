@@ -12,9 +12,6 @@ An end-to-end automated Business Intelligence and Analytics solution built on th
   - **Machine Learning:** Developed and implemented the predictive machine learning model from scratch.
   - **Business Intelligence:** Designed and developed the complete end-to-end Power BI dashboards and business analytics.
     
-- **Nourhan El-Agamy:** ???
-- **Ahmed Mohamed:** ???
-- **Ganna Mohamed:** ???
 
 ---
 
